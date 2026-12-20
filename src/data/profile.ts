@@ -8,7 +8,7 @@ export const PROFILE = {
   education: 'Studying AI & ML engineering at SIES Graduate School of Technology, Mumbai.',
   email: 'daanialmirza@gmail.com',
   github: 'https://github.com/daanialmirza5',
-  linkedin: 'https://www.linkedin.com/in/daanialbaig/',
+  linkedin: 'https://www.linkedin.com/in/daanial-baig/',
 };
 
 export const EXPERIENCE = [
@@ -21,13 +21,16 @@ export const EXPERIENCE = [
   {
     role: 'Web & Android Development Intern',
     org: 'DeveloperOnGo Private Limited',
-    period: 'Jun – Jul 2023',
+    period: 'Jul 2023',
     detail: 'Built responsive web pages, assisted with Android development in Java, and integrated REST APIs.',
   },
 ];
 
 /** Honors exactly as listed on the GitHub profile. */
 export const HONORS = [
+  { result: 'Finalist', event: 'ActTrident AI Hackathon', date: 'Dec 2026', project: 'Governance, risk and compliance track', team: false },
+  { result: 'Finalist', event: 'Rack It Up 2026', date: 'Dec 2026', project: 'Jhaansa', team: false },
+  { result: 'Finalist, top 50 of 1,000+', event: 'TryHackingMe by We Code Coders', date: 'Dec 2026', project: 'BriefReady', team: false },
   { result: '1st Prize', event: 'RocketRide Buildathon, Mumbai', date: 'Aug 2026', project: 'BidFactory', team: true },
   { result: 'Top 10', event: 'HackCelestial', date: 'Sep 2026', project: 'SafarSathi', team: true },
   { result: 'National Finalist', event: 'Smart India Hackathon 2025, Hardware Edition Grand Finale', date: 'Dec 2025', project: 'AI-powered autonomous drone (ROS 2, Visual SLAM, NVIDIA Jetson Orin Nano)', team: true },
