@@ -165,8 +165,12 @@ export const PROJECTS: Project[] = [
     category: 'ai',
     tagline: 'Multi-tenant retrieval-augmented generation with cited answers.',
     summary:
-      'A LangGraph pipeline with query rewriting, hybrid dense and BM25 retrieval on Qdrant, optional reranking and citation checking, behind organization and workspace isolation. An offline harness compares dense, BM25 and reciprocal-rank fusion with MRR and nDCG.',
-    highlights: ['Celery ingestion workers for PDF, DOCX and OCR', 'Integration tests against real Postgres, Redis and Qdrant in CI'],
+      'A LangGraph pipeline with query rewriting, hybrid dense and BM25 retrieval on Qdrant, optional reranking and citation checking, behind organization and workspace isolation. On the public BEIR SciFact benchmark, the app’s own hybrid retrieval reaches nDCG@10 0.714, against 0.652 for BM25 and 0.703 for dense search alone.',
+    highlights: [
+      'Benchmark runs the production retrieval code on public data in GitHub Actions',
+      'Celery ingestion workers for PDF, DOCX and OCR',
+      'Integration tests against real Postgres, Redis and Qdrant in CI',
+    ],
     stack: ['FastAPI', 'LangGraph', 'Qdrant', 'Celery', 'Next.js'],
   },
   {
@@ -257,10 +261,14 @@ export const PROJECTS: Project[] = [
     category: 'robotics',
     tagline: 'Visual inspection with a transparent accept/reject policy.',
     summary:
-      'An inspection workflow around a YOLO inference wrapper: image and video preprocessing, bounding-box evidence, a configurable multi-tier decision policy, history and analytics, plus training and export tooling.',
-    highlights: ['Decision policy is explicit and configurable', 'pytest and Vitest suites'],
+      'An inspection workflow around a YOLOv8n steel-defect model trained on the public NEU-DET dataset (test mAP@50 0.715 over six defect classes): image and video preprocessing, bounding-box evidence, a configurable multi-tier decision policy, history and analytics.',
+    highlights: [
+      'Model trained in GitHub Actions and published as a checksummed release with a model card',
+      'Decision policy is explicit and configurable',
+      'pytest and Vitest suites',
+    ],
     stack: ['FastAPI', 'Ultralytics YOLO', 'OpenCV', 'React'],
-    limits: 'Ships a COCO-pretrained placeholder model; a defect dataset is needed for real defect detection.',
+    limits: 'Weak on fine crazing defects (AP@50 0.30); evaluated on one public dataset only.',
     image: '/shots/inspectedge.webp',
   },
   {
@@ -295,7 +303,10 @@ export const PROJECTS: Project[] = [
     category: 'research',
     tagline: 'See where energy is wasted before you spend.',
     summary: 'Building energy analytics on synthetic data: demand forecasting, anomaly and waste detection, and a what-if optimisation lab with human approval.',
-    highlights: ['Statistical and rule-based anomaly engines', 'Audit trail for approved recommendations'],
+    highlights: [
+      'Event-level anomaly detector scored on held-out seeds: recall 0.72 against 0.49 for the old rules, at lower precision',
+      'Audit trail for approved recommendations',
+    ],
     stack: ['FastAPI', 'statsmodels', 'scikit-learn', 'Next.js'],
     image: '/shots/gridmind.webp',
   },
