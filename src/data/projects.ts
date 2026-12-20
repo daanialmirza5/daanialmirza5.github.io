@@ -159,6 +159,22 @@ export const PROJECTS: Project[] = [
     image: '/shots/riptide.webp',
   },
   {
+    id: 'hnswcpp',
+    name: 'hnsw-cpp',
+    repo: 'hnsw-cpp',
+    category: 'research',
+    tagline: 'Vector search from the paper up.',
+    summary:
+      'A header-only C++17 implementation of HNSW, the graph index behind most vector databases, with AVX2/AVX-512 distance kernels and Python bindings. Benchmarked single-threaded against hnswlib on SIFT-1M, GloVe and Fashion-MNIST: the same recall at every setting, and queries per second in the same range (7,641 vs 6,840 on SIFT at recall 0.95).',
+    highlights: [
+      'Tested against exact search, with graph invariants, save/load and concurrency checks',
+      'CI on GCC, Clang, MSVC and macOS, plus AddressSanitizer and UBSan',
+      'Benchmark runs on public data in GitHub Actions; raw results are in the repo',
+    ],
+    stack: ['C++17', 'SIMD', 'pybind11', 'CMake', 'Python'],
+    limits: 'No deletion, and index build is single-threaded.',
+  },
+  {
     id: 'ragforge',
     name: 'RAGForge',
     repo: 'Rag-forge-ai',

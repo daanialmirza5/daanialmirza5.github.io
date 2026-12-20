@@ -8,7 +8,7 @@ const PUBLIC_REPOS = new Set([
   'SafarSathi', 'ghosttrace', 'datasentinel', 'agentvault', 'SafeJourney', 'followthrough-agent', 'riptide',
   'Rag-forge-ai', 'deep-research-ai', 'sentrix', 'RakshaCall', 'Coolgrid-Webverse', 'EcoSynapse-AI', 'AgriSentinel',
   'InspectEdge', 'lifeline-os', 'SkillGraph', 'gridmind', 'trustledger', 'foodloop', 'EcoLens', 'bid-factory-app',
-  'cricket-auction', 'AuraAI', 'IQOO-MAA-AI', 'civicflow', 'FinShield', 'Turfmate',
+  'cricket-auction', 'AuraAI', 'IQOO-MAA-AI', 'civicflow', 'FinShield', 'Turfmate', 'hnsw-cpp',
 ]);
 
 describe('project data', () => {
