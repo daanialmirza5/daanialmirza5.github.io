@@ -9,6 +9,7 @@ const PUBLIC_REPOS = new Set([
   'Rag-forge-ai', 'deep-research-ai', 'sentrix', 'RakshaCall', 'Coolgrid-Webverse', 'EcoSynapse-AI', 'AgriSentinel',
   'InspectEdge', 'lifeline-os', 'SkillGraph', 'gridmind', 'trustledger', 'foodloop', 'EcoLens', 'bid-factory-app',
   'cricket-auction', 'AuraAI', 'IQOO-MAA-AI', 'civicflow', 'FinShield', 'Turfmate', 'hnsw-cpp',
+  'gb-demand-forecast',
 ]);
 
 describe('project data', () => {
