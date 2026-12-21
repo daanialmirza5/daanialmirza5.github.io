@@ -181,7 +181,7 @@ export const PROJECTS: Project[] = [
     category: 'research',
     tagline: 'A live electricity demand forecast, scored every day against the grid operator.',
     summary:
-      'Forecasts Great Britain’s national electricity demand for every half-hour of the next day from public data (NESO outturn, archived weather forecasts, bank holidays), with a test that proves no input comes from the future. In a 15-month rolling backtest it scores 4.21% MAPE, against 2.95% for NESO’s own day-ahead forecast and 8.25% for same-time-last-week.',
+      'Forecasts Great Britain’s national electricity demand for every half-hour of the next day from public data (NESO outturn, archived weather forecasts, bank holidays), with a test that proves no input comes from the future. In a 15-month rolling backtest it scores 4.14% MAPE, against 2.95% for NESO’s own day-ahead forecast and 8.25% for same-time-last-week.',
     highlights: [
       'A scheduled job validates the inputs, retrains, forecasts tomorrow and scores every finished day',
       'Append-only track record: a forecast, once issued, is never changed',
