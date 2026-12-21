@@ -298,11 +298,13 @@ export const PROJECTS: Project[] = [
       'An inspection workflow around a YOLOv8n steel-defect model trained on the public NEU-DET dataset (test mAP@50 0.715 over six defect classes): image and video preprocessing, bounding-box evidence, a configurable multi-tier decision policy, history and analytics.',
     highlights: [
       'Model trained in GitHub Actions and published as a checksummed release with a model card',
+      'Runs in the browser via ONNX (test mAP@50 0.713); a browser test checks its boxes against Python before each deploy',
       'Decision policy is explicit and configurable',
       'pytest and Vitest suites',
     ],
     stack: ['FastAPI', 'Ultralytics YOLO', 'OpenCV', 'React'],
     limits: 'Weak on fine crazing defects (AP@50 0.30); evaluated on one public dataset only.',
+    live: { label: 'Try the model in your browser', url: 'https://daanialmirza5.github.io/InspectEdge/', note: 'Runs on your device with ONNX Runtime Web; the first load downloads a 12 MB model.' },
     image: '/shots/inspectedge.webp',
   },
   {
