@@ -213,6 +213,7 @@ export const PROJECTS: Project[] = [
     stack: ['Python', 'FastAPI', 'ONNX Runtime', 'React'],
     context: 'D3COY 2026, Round 0.',
     limits: 'The graduated trust-ladder policy engine is not built yet, so every tool call is denied.',
+    live: { label: 'Open the live console', url: 'https://sentrix-console.vercel.app' },
     image: '/shots/sentrix.webp',
   },
   {
@@ -323,7 +324,8 @@ export const PROJECTS: Project[] = [
       'Event-level anomaly detector scored on held-out seeds: recall 0.72 against 0.49 for the old rules, at lower precision',
       'Audit trail for approved recommendations',
     ],
-    stack: ['FastAPI', 'statsmodels', 'scikit-learn', 'Next.js'],
+    stack: ['FastAPI', 'pandas', 'statsmodels', 'Next.js'],
+    live: { label: 'Open the live app', url: 'https://gridmind-energy.vercel.app' },
     image: '/shots/gridmind.webp',
   },
   {
