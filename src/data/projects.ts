@@ -208,6 +208,22 @@ export const PROJECTS: Project[] = [
     limits: 'Two seeds and one small model on a simple dataset: it shows the effect at this scale, not at Llama’s.',
   },
   {
+    id: 'text2sqllora',
+    name: 'text2sql-lora',
+    repo: 'text2sql-lora',
+    category: 'research',
+    tagline: 'A small model fine-tuned for text-to-SQL, scored by running the SQL.',
+    summary:
+      'LoRA fine-tune of Qwen3-0.6B on a free 4-core CPU runner, compared with the untuned model and with Qwen3-1.7B on 1,000 questions about tables never seen in training. Every query is executed on generated SQLite databases. Execution accuracy rises from 55.9% to 85.6% (paired 95% CI +26.5 to +32.9 points), above the larger model’s 65.6%.',
+    highlights: [
+      'Execution scoring after the test-suite method, with unit tests for equivalent and wrong queries',
+      'Schema-grouped split, pinned data and model revisions, every prediction committed',
+      'Found and fixed why runs failed on free runners: emulated bfloat16 on AMD CPUs, and memory',
+    ],
+    stack: ['Python', 'PyTorch', 'PEFT', 'Transformers', 'SQLite', 'GitHub Actions'],
+    limits: 'Most of the gain is learning this dataset’s label conventions; joins stay weak (18% on 22 questions).',
+  },
+  {
     id: 'ragforge',
     name: 'RAGForge',
     repo: 'Rag-forge-ai',
