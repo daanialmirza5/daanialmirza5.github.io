@@ -192,6 +192,22 @@ export const PROJECTS: Project[] = [
     limits: 'NESO’s forecast is still more accurate, most of all on bank holidays and at Christmas.',
   },
   {
+    id: 'gpt2tollama',
+    name: 'gpt2-to-llama',
+    repo: 'gpt2-to-llama',
+    category: 'research',
+    tagline: 'What each change from GPT-2 to Llama is worth, measured one at a time.',
+    summary:
+      'A decoder-only transformer and byte-level BPE tokenizer written from scratch in PyTorch, then a controlled ablation: a GPT-2 block changed one step at a time into a Llama block, with the same data, batches and parameter budget. At 12M parameters and 30M TinyStories tokens, the Llama block ends 0.071–0.074 nats/token lower in validation loss; RoPE gives most of that, RMSNorm makes no measurable difference, and SwiGLU helps in both seeds.',
+    highlights: [
+      'Tests for causality, KV-cache equality, RoPE’s relative-position property and matched parameter counts',
+      'Training resumes from checkpoints across runners with the same batches; a test checks the weights are bit-identical',
+      'All 8 runs train on free GitHub Actions CPUs; results, plot and samples are in the repo',
+    ],
+    stack: ['Python', 'PyTorch', 'GitHub Actions'],
+    limits: 'Two seeds and one small model on a simple dataset: it shows the effect at this scale, not at Llama’s.',
+  },
+  {
     id: 'ragforge',
     name: 'RAGForge',
     repo: 'Rag-forge-ai',
